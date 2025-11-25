@@ -13,7 +13,7 @@ import UserRoles from "./views/homeworks/user-roles/index.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    {/* <App /> */}
+    <App />
     {/* <PropsComponent /> */}
     {/* <ConditionallyView /> */}
     {/* <WeatherInfoView /> */}
@@ -22,6 +22,6 @@ createRoot(document.getElementById("root")).render(
     {/* <TernaryOperator /> */}
     {/* <StockApp /> */}
     {/* <TodoList /> */}
-    <UserRoles />
+    {/* <UserRoles /> */}
   </StrictMode>
 );
